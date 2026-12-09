@@ -1,0 +1,19 @@
+Django>=5.0
+djangorestframework>=3.15
+django-cors-headers>=4.3
+joblib>=1.3
+pandas>=2.0
+scikit-learn>=1.4
+xgboost>=2.0
+openpyxl>=3.1
+
+# Le tirage qui reduit la classe majoritaire. La version doit rester celle du
+# notebook : a graine egale, deux versions peuvent ne pas tirer les memes lignes,
+# et les modeles concurrents ne seraient plus ceux de la section 7.11.
+imbalanced-learn==0.14.2
+
+# Pour relire les reseaux LSTM enregistres par le notebook (section 7.15). La
+# version doit rester celle du notebook : un modele Keras 3 ne se relit pas avec
+# une version anterieure. Sans TensorFlow, le serveur fonctionne toujours, mais
+# il ne propose pas le reseau recurrent et le dit.
+tensorflow==2.21.0
